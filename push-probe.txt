@@ -1,3 +1,5 @@
 DSH GitHub push probe
 UTC: 2026-12-31T07:51:34Z
 Token: <none; credential supplied by GCM>
+second push probe (native full-access Schannel path)
+UTC: 2026-12-31T07:52:02Z
